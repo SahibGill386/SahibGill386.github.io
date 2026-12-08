@@ -1,47 +1,35 @@
 ---
 title: "About"
-summary: "Cybersecurity student, builder, and aspiring security engineer based in Boston."
+summary: "Cybersecurity student at Wentworth, based in Medford, MA."
 ShowToc: false
 ShowReadingTime: false
 ---
 
-I'm **Sahib Gill** — a B.S. Cybersecurity student at **Wentworth Institute of Technology** (Class of 2028), with minors in **Computer Science** and **Data Science**. I'm based in Medford, just outside Boston.
+I'm Sahib, a cybersecurity student at Wentworth Institute of Technology in Boston with a computer science minor. I live in Medford.
 
-Most of what I know, I learned by building things that break — and then figuring out how to detect when they do. My work lives at the seam between **offense and defense**: standing up Active Directory environments, simulating attacks with Kali and Metasploit, and engineering the Splunk and Snort detections that fire when those attacks land. I'm just as comfortable scripting a vulnerability scanner in Python as I am writing the report that explains the findings to a human.
+I like setting things up in a lab, seeing what breaks and figuring out why. Right now that's mostly networking, firewalls and Splunk.
 
-## What I'm looking for
+I'm looking for a Spring 2027 co-op in security or IT.
 
-I'm actively seeking **co-op, internship, and entry-level roles** in security engineering, SOC analysis, and detection — somewhere I can keep building and keep getting sharper.
+## Work
 
-## Toolkit
+**IT Asset Management Intern, Clean Harbors (Jul to Aug 2026).** Imaged and set up laptops, installed SentinelOne on 180+ machines and made sure each one checked in before it left the stockroom, worked ServiceNow tickets and fixed asset records that didn't match the hardware.
 
-* **SIEM & Detection:** Splunk · Wazuh · Snort · Sysmon
+**Retail Associate, CVS Pharmacy (Feb 2023 to Nov 2026).** Registers, customers, and getting self checkout lanes back up when they went down.
 
-* **Offensive:** Metasploit · Burp Suite · BloodHound · Mimikatz · Hashcat
+**On site IT help, Nirvana Restaurant.** Square POS troubleshooting, business email and the website.
 
-* **Network & Recon:** Nmap · Wireshark · Nessus
+## What I've used
 
-* **Forensics:** SIFT Workstation · log analysis
+- Splunk, SentinelOne, Suricata, Nmap, Wireshark
+- OPNsense firewall rules, DNS, DHCP, subnetting
+- Windows 10 and 11, Windows Server 2022, Active Directory, Group Policy
+- Kali and Ubuntu, Docker, VirtualBox, VMware
+- Java, Bash, some Python and PowerShell
+- ServiceNow
 
-* **Languages & Dev:** Python · Java · JavaFX · REST APIs · Git
+## Contact
 
-* **Platforms:** Kali Linux · Active Directory · Group Policy · VMware · Windows / Linux · ServiceNow
-
-
-
-## Education & credentials
-
-- **B.S. Cybersecurity**, Wentworth Institute of Technology — *expected 2028* · minors in CS & Data Science
-- **CompTIA Security+** — *in progress*
-- **BTL1 (Blue Team Level 1)** — *Network Analysis module completed*
-
-## Experience
-
-- **On-Site IT Support — Nirvana Restaurant.** Square POS troubleshooting, business email configuration, and website maintenance.
-- **Retail Associate — CVS Pharmacy, Somerville MA** *(since Feb 2023)*. POS operations and customer service in a detail-sensitive environment.
-
-## Get in touch
-
-- **Email** — [sahibg3281@gmail.com](mailto:sahibg3281@gmail.com)
-- **GitHub** — [github.com/SahibGill386](https://github.com/SahibGill386)
-- **LinkedIn** — [linkedin.com/in/sahibgill-cyber](https://www.linkedin.com/in/sahibgill-cyber)
+- [sahibg3281@gmail.com](mailto:sahibg3281@gmail.com)
+- [GitHub](https://github.com/SahibGill386)
+- [LinkedIn](https://www.linkedin.com/in/sahibgill-cyber)
