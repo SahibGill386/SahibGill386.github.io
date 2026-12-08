@@ -1,20 +1,14 @@
 ---
-title: "Enterprise Active Directory Access Control & GPO Hardening"
-date: 2026-05-15
-weight: 4
-summary: "Architected a secure Windows Server Active Directory environment enforcing Role-Based Access Control (RBAC) and system hardening via GPOs."
-tags: ["Active Directory", "Windows Server", "GPO", "Access Control"]
-ShowToc: true
+title: "Active Directory Access Control and Group Policy"
+date: 2026-03-23
+weight: 6
+summary: "Groups, a locked down file share and Group Policy from my sys admin class."
+tags: ["Active Directory", "Windows Server", "GPO"]
+ShowToc: false
 ---
 
-> **TL;DR** — Deployed and audited a complete Windows Server Active Directory infrastructure implementing robust AGDLP identity design.
+A lab from my sys admin class. I made OUs for Developers, Sales and Admins and set up a Sales file share with nested groups. Sales gets full control, Developers can only read and everyone else is denied, even the admins group.
 
-🔗 **Repo:** [github.com/SahibGill386/Enterprise-AD-Access-Control-GPO](https://://github.com)
+I also used Group Policy to require Ctrl+Alt+Del, limit who can shut a machine down and run a logon script for admins only.
 
-## The Problem
-Default enterprise system configurations lack proper privilege controls, making them highly susceptible to horizontal credential theft or privilege escalation attacks.
-
-## Hardening Actions Executed
-- Enforced strict Password Complexity Policies and Account Lockout thresholds.
-- Disabled legacy LLMNR and NetBIOS protocols via GPO to mitigate network poisoning threats.
-- Configured restricted administrative groups utilizing Least Privilege principles.
+[Repo](https://github.com/SahibGill386/Enterprise-AD-Access-Control-GPO)
