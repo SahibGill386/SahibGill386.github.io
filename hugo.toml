@@ -1,6 +1,6 @@
 baseURL = "https://sahibgill386.github.io/"
 languageCode = "en-us"
-title = "Sahib Gill — Cybersecurity"
+title = "Sahib Gill"
 theme = "PaperMod"
 
 enableRobotsTXT = true
@@ -46,7 +46,7 @@ mainSections = ["projects"]
 
 [params]
   env = "production"
-  description = "Sahib Gill — Cybersecurity student and aspiring security engineer. Detection engineering, offensive security, and network defense."
+  description = "Cybersecurity student at Wentworth. Labs and projects."
   author = "Sahib Gill"
   keywords = ["cybersecurity", "security engineer", "SOC analyst", "detection engineering", "Splunk", "Active Directory", "Boston"]
   DateFormat = "January 2006"
@@ -68,7 +68,7 @@ mainSections = ["projects"]
   [params.profileMode]
     enabled = true
     title = "Sahib Gill"
-    subtitle = "Cybersecurity student & aspiring **security engineer**.<br>I build the lab, run the attack, and write the detection that catches it."
+    subtitle = "Cybersecurity student at Wentworth in Boston.<br>Labs and projects, with what broke and how I fixed it."
     imageUrl = "avatar.svg"
     imageTitle = "Sahib Gill"
     imageWidth = 130
@@ -77,15 +77,12 @@ mainSections = ["projects"]
       name = "Projects"
       url = "projects"
     [[params.profileMode.buttons]]
-      name = "Résumé"
-      url = "resume.pdf"
-    [[params.profileMode.buttons]]
       name = "About"
       url = "about"
 
   [[params.socialIcons]]
     name = "github"
-    title = "GitHub — SahibGill386"
+    title = "GitHub"
     url = "https://github.com/SahibGill386"
   [[params.socialIcons]]
     name = "linkedin"
